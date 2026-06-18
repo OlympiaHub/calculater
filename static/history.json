@@ -1,0 +1,62 @@
+[
+    {
+        "expression": "1+1",
+        "result": "2",
+        "timestamp": "2026-06-18 14:56:02"
+    },
+    {
+        "expression": "235000/2",
+        "result": "117500.0",
+        "timestamp": "2026-06-18 14:56:02"
+    },
+    {
+        "expression": "1+1",
+        "result": "2",
+        "timestamp": "2026-06-18 14:56:18"
+    },
+    {
+        "expression": "1-1",
+        "result": "0",
+        "timestamp": "2026-06-18 14:56:40"
+    },
+    {
+        "expression": "1-1",
+        "result": "0",
+        "timestamp": "2026-06-18 14:56:40"
+    },
+    {
+        "expression": "11",
+        "result": "11",
+        "timestamp": "2026-06-18 14:56:44"
+    },
+    {
+        "expression": "11+1",
+        "result": "12",
+        "timestamp": "2026-06-18 14:56:47"
+    },
+    {
+        "expression": "11+1",
+        "result": "12",
+        "timestamp": "2026-06-18 14:56:50"
+    },
+    {
+        "expression": "1+1",
+        "result": "2",
+        "timestamp": "2026-06-18 14:57:22"
+    },
+    {
+        "expression": "235000/2",
+        "result": "117500.0",
+        "timestamp": "2026-06-18 14:59:25"
+    },
+    {
+        "expression": "1+1",
+        "result": "2",
+        "timestamp": "2026-06-18 14:59:44"
+    },
+    {
+        "expression": "1+2",
+        "result": "3",
+        "timestamp": "2026-06-18 15:01:05"
+    }
+]
